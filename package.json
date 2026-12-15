@@ -1,0 +1,33 @@
+{
+  "name": "hold-to-talk-scribe-flush",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hold-to-talk dictation on Scribe realtime that commits a short audio tail on key release instead of dropping the last words.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "vitest run --reporter=verbose",
+    "compare": "tsx scripts/compare.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@elevenlabs/client": "1.42.1",
+    "@elevenlabs/react": "1.26.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@sinonjs/fake-timers": "15.5.0",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/sinonjs__fake-timers": "15.0.1",
+    "jsdom": "31.3.0",
+    "mock-socket": "9.3.1",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
